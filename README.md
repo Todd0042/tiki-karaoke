@@ -9,7 +9,7 @@
 # 🌴 Tiki Karaoke Lounge & Neon Bar
 
 [![Version](https://img.shields.io/badge/Version-1.1.4-ff2a85.svg)](https://github.com/Todd0042/tiki-karaoke/releases)
-[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-00f0ff.svg)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-00f0ff.svg)](LICENSE)
 [![Platform: Linux & Windows](https://img.shields.io/badge/Platform-Linux%20(AppImage)%20%7C%20Windows-orange.svg)](https://github.com/Todd0042/tiki-karaoke/releases)
 [![Python: 3.10+](https://img.shields.io/badge/Python-3.10%2B-39ff14.svg)]()
 [![FastAPI + WebSockets](https://img.shields.io/badge/Backend-FastAPI%20%2B%20WebSockets-teal.svg)]()
@@ -138,7 +138,7 @@ Download the standalone Windows release on **[itch.io (Tiki Karaoke Lounge)](htt
 * **Portable ZIP**: Extract `TikiKaraoke-Pro-Windows-v1.1.4-Portable.zip` anywhere and launch `TikiKaraoke.exe` (no administrative privileges required; FFmpeg and WASAPI mic router come pre-bundled).
 
 ### 🛠️ Run from Source (Cross-Platform)
-Tiki Karaoke is fully open-source and can be run directly from source on any operating system:
+Tiki Karaoke is fully source-available and can be run directly from source on any operating system:
 ```bash
 # 1. Clone the repository
 git clone https://github.com/Todd0042/tiki-karaoke.git
@@ -597,7 +597,7 @@ Tiki Karaoke Lounge is built around three core ethical commitments: **honest sof
 * Tiki Karaoke contains **no analytics trackers, no telemetry pings, no advertisements, and no mandatory cloud accounts**. Your song catalog, singer history, and live performance recordings remain 100% on your own storage drive.
 
 ### ⚖️ 4. Software License & Commercial Inquiries
-* **Non-Commercial Use (Free & Open Source)**: Tiki Karaoke Lounge is licensed for personal, hobbyist, educational, and non-commercial recreational use under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**.
+* **Non-Commercial Use (Free, Source-Available)**: Tiki Karaoke Lounge is licensed for personal, hobbyist, educational, and non-commercial recreational use under the **[PolyForm Noncommercial License 1.0.0](LICENSE)**.
 * **Commercial Licensing Inquiries**: Use of the software in commercial venues (bars, restaurants, paid events, or commercial KJ services) is not permitted under the standard non-commercial license. If you are interested in inquiring about a separate commercial software license, you may reach out to **[todd.0042.git@gmail.com](mailto:todd.0042.git@gmail.com)**.
 * **User Responsibility for Media & Public Performance Rights**: Any software license for Tiki Karaoke Lounge covers *only* the software player application itself. Users, hosts, and venue operators are **100% solely responsible** for purchasing or acquiring legally licensed karaoke backing tracks and for securing all required public performance licenses (e.g., ASCAP, BMI, SESAC, GMR, SOCAN, PRS) applicable to their venue or jurisdiction.
 * **Third-Party Open-Source Attributions**: FFmpeg, `cloudflared`, `bore`, `yt-dlp`, FastAPI, and Python runtime attributions and licenses are documented in [packaging/windows/THIRD_PARTY_LICENSES.txt](packaging/windows/THIRD_PARTY_LICENSES.txt) and the in-app `/legal` page.
@@ -605,7 +605,7 @@ Tiki Karaoke Lounge is built around three core ethical commitments: **honest sof
 ---
 
 <p align="center">
-  If you enjoy hosting parties with Tiki Karaoke Lounge, consider supporting open-source development:<br/><br/>
+  If you enjoy hosting parties with Tiki Karaoke Lounge, consider supporting its development:<br/><br/>
   <a href="https://ko-fi.com/todd0042" target="_blank">
     <img src="https://img.shields.io/badge/☕_Support_Tiki_Karaoke_on_Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi">
   </a>
